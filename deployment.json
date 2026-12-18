@@ -46,6 +46,34 @@
         "validator:idle:ERROR"
       ],
       "seconds": 53
+    },
+    "register_fixture": "0x61367ca49b0d8a415885ccbf3beebb4b38c911129f2b2e4143d74f87dd283055",
+    "register_fixtureInfo": {
+      "hash": "0x61367ca49b0d8a415885ccbf3beebb4b38c911129f2b2e4143d74f87dd283055",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS"
+      ],
+      "seconds": 35
+    },
+    "audit_fixture": "0x5a1ffe67c6f76a44ecca9c64b6f9c3ac4955a489e8982d5ff3ce8a2568459ecb",
+    "audit_fixtureInfo": {
+      "hash": "0x5a1ffe67c6f76a44ecca9c64b6f9c3ac4955a489e8982d5ff3ce8a2568459ecb",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:agree:SUCCESS"
+      ],
+      "seconds": 36
     }
   },
   "bundles": {
@@ -77,6 +105,37 @@
         "verdict": "PASS_PREFLIGHT",
         "violations": []
       }
+    },
+    "2": {
+      "get_bundle": {
+        "claim": "Test fixture owned by the proofbundle-preflight repository: theorem fixture_result states n + 0 = n for every natural number n. It is deliberately broken and expected to be blocked.",
+        "created_at": 1797587472,
+        "id": 2,
+        "max_artifact_bytes": 65536,
+        "max_source_bytes": 32768,
+        "registrant": "0x90890e09266e8BCC51542A94237B67826C16b5C5",
+        "status": "AUDITED",
+        "theorem_name": "fixture_result",
+        "url": "https://raw.githubusercontent.com/QdanF/proofbundle-preflight-genlayer/93575c64daa3e10e2b796429ad8148de0be833cd/fixtures/blocked-sorry-fixture.lean"
+      },
+      "get_audit": {
+        "alignment": "NOT_CHECKED",
+        "artifact_bytes": 676,
+        "attempts": 1,
+        "audited_at": 1797587513,
+        "digest_sha256_fetched_text": "582de11f5f20efce514d97c2950e677ddf766dd27626125148114996c7546e9d",
+        "id": 2,
+        "import_count": 0,
+        "leader_rationale_unverified": "",
+        "mask": 1,
+        "source_bytes": 676,
+        "status": "AUDITED",
+        "theorem_present": true,
+        "verdict": "BLOCKED",
+        "violations": [
+          "SORRY"
+        ]
+      }
     }
   },
   "measurement_note": "Byte sizes/digest are of GenVM-fetched text (gl.nondet.web.render mode=text), which normalises whitespace: seed artifact 17,528 raw bytes fetched as 16,712 bytes (-4.7%), JSON intact.",
@@ -86,5 +145,26 @@
     "raw_bytes": 17528,
     "json_ok": true,
     "theorem_present": true
+  },
+  "get_stats": {
+    "by_verdict": {
+      "BLOCKED": 1,
+      "PASS_PREFLIGHT": 1
+    },
+    "max_attempts": 3,
+    "total_bundles": 2,
+    "violation_bits": {
+      "ADMIT": 2,
+      "ARTIFACT_TOO_BIG": 128,
+      "AXIOM_DECL": 4,
+      "BV_DECIDE": 16,
+      "MALFORMED_JSON": 512,
+      "NATIVE_DECIDE": 8,
+      "SORRY": 1,
+      "SOURCE_TOO_BIG": 256,
+      "THEOREM_FIELD_MISMATCH": 1024,
+      "THEOREM_MISSING": 64,
+      "UNSAFE": 32
+    }
   }
 }
