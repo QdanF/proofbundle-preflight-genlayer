@@ -120,7 +120,22 @@ noted that `mz` encodes both mean-zero and `|F| ≤ 1`, and that positive
 masses are required for the normalised bounds — which is the definition
 context doing its job.
 
-<!-- FIXTURE-RESULT -->
+**Bundle 2 — our own deliberately broken fixture, BLOCKED.**
+[`fixtures/blocked-sorry-fixture.lean`](fixtures/blocked-sorry-fixture.lean),
+pinned at commit `93575c64daa3e10e2b796429ad8148de0be833cd`, contains the word
+`sorry` in a comment, in a string, and once for real. No one else's work is
+involved, and no LLM was called:
+
+```json
+{"alignment": "NOT_CHECKED", "artifact_bytes": 676, "mask": 1,
+ "theorem_present": true, "verdict": "BLOCKED", "violations": ["SORRY"],
+ "digest_sha256_fetched_text": "582de11f5f20efce514d97c2950e677ddf766dd27626125148114996c7546e9d"}
+```
+
+`is_pass(1, "0ccbdd96…")` returns `true` live; stats show one
+`PASS_PREFLIGHT`, one `BLOCKED`. All five transactions (deploy, two
+registrations, two audits) finalized `MAJORITY_AGREE` / `SUCCESS` on the
+first attempt — hashes and validator votes in `deployment.json`.
 
 ## Honest limits
 
