@@ -1,0 +1,90 @@
+{
+  "network": "GenLayer StudioNet",
+  "chainId": 61999,
+  "contract": "0x83D0dB6772E1Bc806c99eD79FccAa5B4B130134d",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x83D0dB6772E1Bc806c99eD79FccAa5B4B130134d",
+  "deployer": "0x90890e09266e8BCC51542A94237B67826C16b5C5",
+  "deployTx": "0x7b5c59e770f0b991e4ada05b6fedface8adc3d10b94c7e46e69dc238696bf32b",
+  "deployInfo": {
+    "hash": "0x7b5c59e770f0b991e4ada05b6fedface8adc3d10b94c7e46e69dc238696bf32b",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "validators": [
+      "validator:agree:SUCCESS",
+      "validator:agree:SUCCESS",
+      "validator:idle:ERROR",
+      "validator:idle:ERROR"
+    ],
+    "seconds": 36
+  },
+  "transactions": {
+    "register_seed": "0x56d9f01f6f951ab22473951902bfe6c2f9fae978e6bee12edcb7031683c726d6",
+    "register_seedInfo": {
+      "hash": "0x56d9f01f6f951ab22473951902bfe6c2f9fae978e6bee12edcb7031683c726d6",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR"
+      ],
+      "seconds": 36
+    },
+    "audit_seed": "0xecd8e23862c97895e983a3a9ad6bcc508ed42b153aee4c0fbc778309511a4257",
+    "audit_seedInfo": {
+      "hash": "0xecd8e23862c97895e983a3a9ad6bcc508ed42b153aee4c0fbc778309511a4257",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:idle:ERROR"
+      ],
+      "seconds": 53
+    }
+  },
+  "bundles": {
+    "1": {
+      "get_bundle": {
+        "claim": "For an arbitrary finite group G (nonabelian allowed) and a 1 x n strip of plaquettes with rational conjugation-invariant weights w i, theorem result states in one conjunction: the boundary holonomy equals the ordered product of the transported plaquettes; for fixed bottom and vertical links the transported plaquettes are bijective in the top links; for every rational observable F of the boundary holonomy the weighted sum over link configurations equals ff G n = |G|^(2n+1) times the independent-plaquette sum; the constant observable case factorises into ff G n times the product of the total weight masses; and, given uniform lower bounds e i for the weights (and positive masses where the statement requires them), absolute-value bounds for mean-zero observables bounded by 1 and for the deviation of the boundary-holonomy probability from 1/|G|, with per-plaquette product factors. No torus, continuum, or mass-gap claim is made.",
+        "created_at": 1797587326,
+        "id": 1,
+        "max_artifact_bytes": 65536,
+        "max_source_bytes": 32768,
+        "registrant": "0x90890e09266e8BCC51542A94237B67826C16b5C5",
+        "status": "AUDITED",
+        "theorem_name": "result",
+        "url": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/d842308ca871b5d5b5383d341a8897c3d2b893a3/research/artifacts/nonabelian-2d-strip-exact-area-decay.json"
+      },
+      "get_audit": {
+        "alignment": "ALIGNED",
+        "artifact_bytes": 16712,
+        "attempts": 1,
+        "audited_at": 1797587365,
+        "digest_sha256_fetched_text": "0ccbdd969eba9ed95692a616c526b6eab6e0b981ddf0575845b75e6e4fff3fb4",
+        "id": 1,
+        "import_count": 8,
+        "leader_rationale_unverified": "The conjunction states the boundary identity, bijectivity in the top links, the independent-plaquette sum identity with factor |G|^(2n+1), and the constant-observable factorisation. Its remaining clauses give the described product bounds, with mz encoding both mean zero and absolute value at most 1, and positive masses required for the normalised bounds.",
+        "mask": 0,
+        "source_bytes": 15982,
+        "status": "AUDITED",
+        "theorem_present": true,
+        "verdict": "PASS_PREFLIGHT",
+        "violations": []
+      }
+    }
+  },
+  "measurement_note": "Byte sizes/digest are of GenVM-fetched text (gl.nondet.web.render mode=text), which normalises whitespace: seed artifact 17,528 raw bytes fetched as 16,712 bytes (-4.7%), JSON intact.",
+  "probe": {
+    "note": "throwaway probe contract used first to measure fetch behaviour",
+    "fetched_bytes": 16712,
+    "raw_bytes": 17528,
+    "json_ok": true,
+    "theorem_present": true
+  }
+}
